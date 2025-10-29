@@ -4,7 +4,8 @@
     <title>Balijatra</title>
 </head>
 <body bgcolor="green">
-    <h1>Jay shree Jagannath</h1>
+    <h1>Jay shree Jagannath
+    jay shree ram</h1>
     <p>Welcome you to all Balijatra 2025</p>
 </body>
 </html>
