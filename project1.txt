@@ -3,7 +3,7 @@
 <head>
     <title>Balijatra</title>
 </head>
-<body bgcolor="brown">
+<body bgcolor="green">
     <h1>Jay shree Jagannath</h1>
     <p>Welcome you to all Balijatra 2025</p>
 </body>
